@@ -1,1 +1,0 @@
-(ntd. "technical" content here).
